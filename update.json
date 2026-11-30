@@ -1,1 +1,8 @@
-{"versionCode":100,"versionName":"1.0.0","minVersionCode":100,"apkUrl":"","sha256":"","notes":"Initial release"}
+{
+  "versionCode": 100,
+  "versionName": "1.0.0",
+  "minVersionCode": 100,
+  "apkUrl": "https://github.com/Dotngnix/HTB-CPTS-Study-releases/releases/download/v1.0.0/HTB-CPTS-Study-1.0.0.apk",
+  "sha256": "a92d0102ccf741b9ae9d444100bfb5c63149ad968cf0ba9a67a81b184c6e3738",
+  "notes": "Release 1.0.0 - Play Store ready"
+}
